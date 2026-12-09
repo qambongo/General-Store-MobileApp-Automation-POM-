@@ -5,6 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+// End-to-end flow: fill the form, add a product to the cart, accept terms and proceed to purchase.
 public class CartPageTest extends BaseTest {
     @Test(groups = {"smoke"})
     public void PageTest() throws InterruptedException {

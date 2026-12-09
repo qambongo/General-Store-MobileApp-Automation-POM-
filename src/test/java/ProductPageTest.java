@@ -2,6 +2,7 @@ import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+// Gets past the form, checks the product screen loads, then adds a product and opens the cart.
 public class ProductPageTest extends BaseTest{
     @Test
     public void PageTest() throws InterruptedException {

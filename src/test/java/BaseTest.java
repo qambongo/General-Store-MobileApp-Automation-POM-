@@ -14,9 +14,11 @@ import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.Duration;
 
+// Parent class for all tests: starts a fresh Appium session before each test and closes it after.
 public class BaseTest {
     public AndroidDriver driver;
 
+    // Connect to a local Appium server and install/launch the General Store APK on the named device.
     @BeforeMethod(alwaysRun = true)
     public void configureAppium() throws MalformedURLException {
         UiAutomator2Options options = new UiAutomator2Options();
@@ -31,6 +33,7 @@ public class BaseTest {
     }
 
 
+    // On failure, save a screenshot to ./image.png (overwritten each time), then end the session.
     @AfterMethod(alwaysRun = true)
     public void tearDown(ITestResult result) throws IOException {
         if (result.getStatus() == ITestResult.FAILURE) {
